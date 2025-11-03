@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Reservar clase</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <h2>Reservá tu clase de tiro con arco</h2>
+  <form method="POST" action="/reserva">
+    <label for="nombre">Nombre:</label>
+    <input type="text" name="nombre" required><br><br>
+
+    <label for="fecha">Fecha:</label>
+    <input type="date" name="fecha" required><br><br>
+
+    <button type="submit">Reservar</button>
+  </form>
+</body>
+</html>

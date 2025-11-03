@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head><title>Panel de administración</title></head>
+<body>
+  <h2>Reservas registradas</h2>
+  <ul>
+    {% for nombre, fecha in reservas %}
+      <li>{{ nombre }} - {{ fecha }}</li>
+    {% endfor %}
+  </ul>
+
+  <h2>Productos disponibles</h2>
+  <ul>
+    {% for nombre, precio in productos %}
+      <li>{{ nombre }} - ${{ precio }}</li>
+    {% endfor %}
+  </ul>
+</body>
+</html>

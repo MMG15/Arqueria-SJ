@@ -1,0 +1,13 @@
+ <!DOCTYPE html>
+<html>
+<head><title>Productos</title></head>
+<body>
+  <h2>Kits y accesorios disponibles</h2>
+  <ul>
+    {% for nombre, precio in productos %}
+      <li>{{ nombre }} - ${{ precio }}</li>
+    {% endfor %}
+  </ul>
+</body>
+</html>
+
